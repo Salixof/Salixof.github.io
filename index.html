@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ЭнергоПроф — приложения для энергетики и промышленности</title>
+  <meta name="description" content="Каталог приложений для энергетики и промышленности: симулятор переключений 6 кВ, толщинометрия опор, справочник по подстанциям, генератор протоколов и другие инструменты." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <div class="bg-decor" aria-hidden="true">
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+    <div class="orb orb-c"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#top">
+        <span class="brand__mark">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </span>
+        <span class="brand__name">ЭнергоПроф</span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#products">Продукты</a>
+        <a href="#benefits">Преимущества</a>
+        <a href="#howto">Как купить</a>
+        <a href="#contacts">Контакты</a>
+        <a class="btn btn--small btn--ghost" href="#contacts">Связаться</a>
+      </nav>
+      <button class="nav__burger" id="burger" aria-label="Меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__badge reveal">
+          <span class="pulse-dot"></span>
+          Инженерное ПО для энергетики и промышленности
+        </div>
+        <h1 class="hero__title reveal">Профессиональные приложения<span class="grad-text"> для обучения и контроля</span></h1>
+        <p class="hero__subtitle reveal">
+          Тренажёры оперативных переключений, справочники, генераторы протоколов и
+          инструменты контроля — созданы для реальной работы энергетиков.
+        </p>
+        <div class="hero__actions reveal">
+          <a class="btn btn--primary" href="#products">
+            Смотреть каталог
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#contacts">Связаться с нами</a>
+        </div>
+        <div class="hero__stats reveal">
+          <div class="stat"><div class="stat__num" data-count="7">7</div><div class="stat__label">продуктов в каталоге</div></div>
+          <div class="stat"><div class="stat__num">5</div><div class="stat__label">готовых сценариев переключений</div></div>
+          <div class="stat"><div class="stat__num">0,4–6</div><div class="stat__label">кВ, сетевой диапазон</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRODUCTS ============ -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-head__tag">Каталог</span>
+          <h2 class="section-head__title">Наши продукты</h2>
+          <p class="section-head__sub">Каждое решение можно адаптировать под задачи вашей организации — внедрение, обучение и сопровождение включены.</p>
+        </div>
+        <div class="grid" id="productGrid">
+          <noscript>
+            <p class="noscript">Включите JavaScript, чтобы увидеть каталог продуктов, или напишите нам напрямую: <a href="mailto:salihoff.ildar2015@yandex.ru">salihoff.ildar2015@yandex.ru</a></p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BENEFITS ============ -->
+    <section class="section section--alt" id="benefits">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-head__tag">Почему мы</span>
+          <h2 class="section-head__title">Решения, проверенные в работе</h2>
+          <p class="section-head__sub">Мы не просто пишем код — мы строим инструменты, которые экономят время и снижают риск ошибок персонала.</p>
+        </div>
+        <div class="grid grid--4">
+          <div class="benefit reveal">
+            <div class="benefit__icon grad-a"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <h3>Контроль безопасности</h3>
+            <p>Встроенные валидаторы не позволяют выполнять опасные операции: под нагрузкой, под напряжением и в неверной последовательности.</p>
+          </div>
+          <div class="benefit reveal">
+            <div class="benefit__icon grad-b"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg></div>
+            <h3>Готовые сценарии</h3>
+            <p>Порядок оперативных переключений уже заложен: вывод в ремонт, ввод в работу, останов секции — работайте сразу.</p>
+          </div>
+          <div class="benefit reveal">
+            <div class="benefit__icon grad-c"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 14.6 7.2 17l.9-5.4L4.2 7.7l5.4-.8z"/></svg></div>
+            <h3>Адаптация под задачи</h3>
+            <p>Любой продукт настраивается: свои схемы, нормы, данные предприятий, фирменный стиль и интеграция с внутренними системами.</p>
+          </div>
+          <div class="benefit reveal">
+            <div class="benefit__icon grad-d"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg></div>
+            <h3>Сопровождение</h3>
+            <p>Доставка лицензии, инструкции по установке, обновления и поддержка после покупки — на связи со своими пользователями.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW TO BUY ============ -->
+    <section class="section" id="howto">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-head__tag">Порядок покупки</span>
+          <h2 class="section-head__title">Как приобрести</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <div class="step__num">01</div>
+            <h3>Выберите продукт</h3>
+            <p>Изучите каталог и откройте подробное описание — характеристики, платформы и состав поставки.</p>
+          </li>
+          <li class="step reveal">
+            <div class="step__num">02</div>
+            <h3>Оставьте заявку</h3>
+            <p>Нажмите «Купить» или напишите нам. Уточним задачи, количество рабочих мест и условия лицензирования.</p>
+          </li>
+          <li class="step reveal">
+            <div class="step__num">03</div>
+            <h3>Согласуем и передадим</h3>
+            <p>Определим сроки и стоимость, заключим договор и передадим файлы с инструкцией по установке.</p>
+          </li>
+        </ol>
+        <div class="howto-cta reveal">
+          <p>Не знаете, что подойдёт? <strong>Опишите свою задачу</strong> — поможем подобрать решение.</p>
+          <a class="btn btn--primary" href="#contacts">Задать вопрос</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACTS ============ -->
+    <section class="section section--alt" id="contacts">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-head__tag">Контакты</span>
+          <h2 class="section-head__title">Свяжитесь с нами</h2>
+          <p class="section-head__sub">Ответим на вопросы о продуктах, ценах, адаптации и технической поддержке.</p>
+        </div>
+        <div class="contacts reveal" id="contactsWrap"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="brand">
+        <span class="brand__mark">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </span>
+        <span>ЭнергоПроф</span>
+      </div>
+      <p class="footer__copy">© 2026 ЭнергоПроф. Приложения для энергетики и промышленности.</p>
+      <div class="footer__nav">
+        <a href="#products">Продукты</a>
+        <a href="#benefits">Преимущества</a>
+        <a href="#howto">Как купить</a>
+        <a href="#contacts">Контакты</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ PRODUCT MODAL ============ -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel">
+      <button class="modal__close" data-close-modal aria-label="Закрыть">&times;</button>
+      <div class="modal__head">
+        <div class="modal__icon modal__icon--large" id="modalIcon"></div>
+        <div>
+          <div class="modal__chips" id="modalChips"></div>
+          <h3 class="modal__title" id="modalTitle"></h3>
+        </div>
+      </div>
+      <p class="modal__text" id="modalDesc"></p>
+      <h4 class="modal__h">Состав поставки</h4>
+      <ul class="modal__list" id="modalList"></ul>
+      <div class="modal__meta" id="modalMeta"></div>
+      <div class="modal__buy">
+        <div>
+          <span class="modal__price-label">Стоимость</span>
+          <div class="modal__price" id="modalPrice"></div>
+        </div>
+        <a class="btn btn--primary" id="modalBuy" href="#contacts">Купить</a>
+      </div>
+      <div class="modal__pay">
+        <h4 class="modal__h">Способы оплаты</h4>
+        <p class="modal__pay-intro" id="modalPayIntro"></p>
+        <ul class="modal__methods" id="modalMethods"></ul>
+        <p class="modal__pay-note">После оплаты напишите нам в Telegram или на почту — пришлём лицензию, файлы и инструкцию по установке.</p>
+        <div class="modal__cta">
+          <a class="btn btn--ghost" id="modalTelegram" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            Написать в Telegram
+          </a>
+          <a class="btn btn--ghost" id="modalMail" href="#">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+            Написать на почту
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
